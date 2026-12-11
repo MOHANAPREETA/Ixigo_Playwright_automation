@@ -1,0 +1,30 @@
+Reading Excel file:
+C:\Users\mohanac\project\test-data\ixigo-test-data.xlsx
+Excel data successfully loaded:
+{
+  testCaseId: 'IXIGO_001',
+  mobileNumber: '8438542755',
+  fromCode: 'MS',
+  toCode: 'ED',
+  journeyDate: '28-12-2026',
+  travelClass: 'SL',
+  fullName: 'Mohana',
+  age: 24,
+  gender: 'Female',
+  berthPreference: 'Lower Berth',
+  nationality: 'India'
+}
+Excel data successfully loaded: {
+  testCaseId: 'IXIGO_001',
+  mobileNumber: '8438542755',
+  fromCode: 'MS',
+  toCode: 'ED',
+  journeyDate: '28-12-2026',
+  travelClass: 'SL',
+  fullName: 'Mohana',
+  age: 24,
+  gender: 'Female',
+  berthPreference: 'Lower Berth',
+  nationality: 'India'
+}
+Invalid PNR error displayed successfully.
